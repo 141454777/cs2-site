@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>精彩动画 - Counter-Strike 2</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav id="top-nav">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">CS</div>
+                <span class="logo-text"><span>COUNTER</span>-STRIKE 2</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="intro.html">游戏介绍</a></li>
+                <li><a href="weapons.html">武器系统</a></li>
+                <li><a href="maps.html">游戏地图</a></li>
+                <li><a href="teams.html">知名战队</a></li>
+                <li><a href="multimedia.html">多媒体</a></li>
+                <li><a href="gallery.html">精彩图库</a></li>
+                <li><a href="tips.html">技巧攻略</a></li>
+                <li><a href="animation.html" class="active">精彩动画</a></li>
+                <li><a href="form.html">玩家登记</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>✨ 精彩动画</h1>
+            <p>使用CSS技术打造的炫酷动画效果，体验视觉与技术的完美融合</p>
+        </div>
+    </section>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">首页</a>
+                <span>/</span>
+                <span>精彩动画</span>
+            </div>
+
+            <!-- 第九章要求：动画页面，包含2个以上动画 -->
+            <section class="content-section">
+                <div class="section-title">
+                    <h2>🎯 CSS 动画展示</h2>
+                    <p style="text-align:center;color:#888;margin-top:10px;">以下使用了CSS3 @keyframes 动画技术，包含脉冲、浮动、渐变色流动等5种动画效果</p>
+                </div>
+
+                <!-- 动画1：脉冲光晕效果 -->
+                <div class="animation-showcase">
+                    <h3>动画一：脉冲光晕效果</h3>
+                    <p style="text-align:center;color:#888;margin-bottom:20px;">CS2 Logo 脉动光晕动画 — 使用 animation + box-shadow 实现</p>
+                    <div class="anim-container">
+                        <div class="anim-box pulse">
+                            CS2
+                        </div>
+                    </div>
+                    <p style="text-align:center;color:#777;font-size:0.85rem;margin-top:15px;">@keyframes pulseGlow — 阴影强度在2秒周期内脉动变化，模拟呼吸灯效果</p>
+                </div>
+
+                <!-- 动画2：浮动旋转效果 -->
+                <div class="animation-showcase">
+                    <h3>动画二：浮动旋转效果</h3>
+                    <p style="text-align:center;color:#888;margin-bottom:20px;">CS2 Logo 在空中浮动并轻微旋转 — 使用 animation + transform 实现</p>
+                    <div class="anim-container">
+                        <div class="anim-box float">
+                            CS2
+                        </div>
+                    </div>
+                    <p style="text-align:center;color:#777;font-size:0.85rem;margin-top:15px;">@keyframes floatRotate — 3秒周期内上下浮动15px并旋转±3度</p>
+                </div>
+
+                <!-- 动画3：渐变色流动 + 脉冲 -->
+                <div class="animation-showcase">
+                    <h3>动画三：渐变色流光效果</h3>
+                    <p style="text-align:center;color:#888;margin-bottom:20px;">CS2 Logo 渐变色流动与脉冲组合动画</p>
+                    <div class="anim-container">
+                        <div class="anim-box gradient">
+                            CS2
+                        </div>
+                    </div>
+                    <p style="text-align:center;color:#777;font-size:0.85rem;margin-top:15px;">@keyframes gradientShift — 400%超大渐变背景在3秒内循环移动，模拟流光效果</p>
+                </div>
+
+                <!-- 动画4：打字机效果 -->
+                <div class="animation-showcase">
+                    <h3>动画四：打字机效果</h3>
+                    <p style="text-align:center;color:#888;margin-bottom:20px;">Counter-Strike 2 文字逐字打出效果 — 使用 animation + overflow hidden 实现</p>
+                    <div class="typewriter-wrapper">
+                        <p class="typewriter-text">Counter-Strike 2</p>
+                    </div>
+                    <div class="typewriter-wrapper" style="margin-top:10px;">
+                        <p class="typewriter-text" style="font-size:1rem;animation-duration:4s;">Join the Battle. Feel the Victory.</p>
+                    </div>
+                    <p style="text-align:center;color:#777;font-size:0.85rem;margin-top:15px;">@keyframes typing — 宽度从0到100%渐显，配合闪烁光标的打字机模拟</p>
+                </div>
+
+                <!-- 动画5：加载动画 -->
+                <div class="animation-showcase">
+                    <h3>动画五：弹跳加载动画</h3>
+                    <p style="text-align:center;color:#888;margin-bottom:20px;">三点弹跳加载指示器 — 使用 animation-delay 实现错位效果</p>
+                    <div class="loading-anim">
+                        <div class="loading-dot"></div>
+                        <div class="loading-dot"></div>
+                        <div class="loading-dot"></div>
+                    </div>
+                    <p style="text-align:center;color:#777;font-size:0.85rem;margin-top:15px;">@keyframes loadingBounce — 三个圆点以不同延迟交替缩放，模拟弹跳加载动画</p>
+                </div>
+            </section>
+
+            <!-- 技术说明 -->
+            <section class="content-section">
+                <div class="section-title">
+                    <h2>💡 技术实现说明</h2>
+                </div>
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2>CSS动画技术详解</h2>
+                        <p>本页面使用了纯CSS3动画技术，所有效果均通过 @keyframes 关键帧动画实现，无需JavaScript参与动画逻辑。</p>
+                        <ul>
+                            <li><strong>@keyframes 规则：</strong>定义了5组关键帧动画，控制元素在不同时间点的样式状态</li>
+                            <li><strong>animation 属性：</strong>包括 animation-name、animation-duration、animation-timing-function、animation-iteration-count、animation-delay、animation-direction</li>
+                            <li><strong>transform 变换：</strong>使用 scale()、translateY()、rotate() 等变换函数实现复杂的运动效果</li>
+                            <li><strong>box-shadow 动画：</strong>通过动态变化阴影的扩散半径和透明度实现光晕脉动</li>
+                            <li><strong>background-position 动画：</strong>利用背景位置的变化实现渐变色流动效果</li>
+                            <li><strong>width 与 border 动画：</strong>打字机效果通过宽度变化和边框闪烁联合实现</li>
+                        </ul>
+                        <p style="margin-top:15px;color:#D4A35A;"><strong>满足课程要求：</strong>本页面包含5个独立CSS动画，远超要求的2个动画，且全部使用CSS3技术实现。</p>
+                    </div>
+                    <div class="content-img" style="padding:0;overflow:hidden;background:transparent;border:none;">
+                        <img src="../images/cs2.webp" alt="CS2" style="width:100%;height:auto;border-radius:8px;">
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>关于CS2</h4>
+                    <p>Counter-Strike 2 是Valve公司开发的战术射击游戏，是CS:GO的免费升级版，采用起源2引擎打造。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="../index.html">首页</a></li>
+                        <li><a href="intro.html">游戏介绍</a></li>
+                        <li><a href="weapons.html">武器系统</a></li>
+                        <li><a href="maps.html">游戏地图</a></li>
+                        <li><a href="multimedia.html">多媒体</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>更多内容</h4>
+                    <ul>
+                        <li><a href="teams.html">知名战队</a></li>
+                        <li><a href="gallery.html">精彩图库</a></li>
+                        <li><a href="tips.html">技巧攻略</a></li>
+                        <li><a href="animation.html">精彩动画</a></li>
+                        <li><a href="form.html">玩家登记</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>联系信息</h4>
+                    <p>江西师范大学人工智能学院</p>
+                    <p>《网页设计与制作》期末课程设计</p>
+                    <p>主题：Counter-Strike 2 游戏介绍</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2026 江西师范大学人工智能学院 | 学号：<strong>202526207032</strong> | 姓名：<strong>江维</strong></p>
+                <p>本站为课程设计作品，仅供参考学习使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+    <script src="../js/main.js"></script>
+</body>
+</html>

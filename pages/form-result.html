@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登记成功 - Counter-Strike 2</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav id="top-nav">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">CS</div>
+                <span class="logo-text"><span>COUNTER</span>-STRIKE 2</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="intro.html">游戏介绍</a></li>
+                <li><a href="weapons.html">武器系统</a></li>
+                <li><a href="maps.html">游戏地图</a></li>
+                <li><a href="teams.html">知名战队</a></li>
+                <li><a href="multimedia.html">多媒体</a></li>
+                <li><a href="gallery.html">精彩图库</a></li>
+                <li><a href="tips.html">技巧攻略</a></li>
+                <li><a href="animation.html">精彩动画</a></li>
+                <li><a href="form.html">玩家登记</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>📋 登记结果</h1>
+            <p>表单提交成功，以下为您的登记信息</p>
+        </div>
+    </section>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="../index.html">首页</a>
+                <span>/</span>
+                <a href="form.html">玩家登记</a>
+                <span>/</span>
+                <span>登记结果</span>
+            </div>
+
+            <section class="content-section">
+                <div class="result-container">
+                    <div class="result-icon">✅</div>
+                    <h2>登记成功！</h2>
+                    <p>感谢您加入CS2玩家社区，以下是您提交的信息汇总。请核对信息是否正确。</p>
+
+                    <table class="result-table" id="resultTable">
+                        <tr>
+                            <th>游戏昵称</th>
+                            <td id="displayNickname">—</td>
+                        </tr>
+                        <tr>
+                            <th>真实姓名</th>
+                            <td id="displayRealname">—</td>
+                        </tr>
+                        <tr>
+                            <th>电子邮箱</th>
+                            <td id="displayEmail">—</td>
+                        </tr>
+                        <tr>
+                            <th>手机号码</th>
+                            <td id="displayPhone">—</td>
+                        </tr>
+                        <tr>
+                            <th>年龄</th>
+                            <td id="displayAge">—</td>
+                        </tr>
+                        <tr>
+                            <th>游戏段位</th>
+                            <td id="displayRank">—</td>
+                        </tr>
+                        <tr>
+                            <th>游戏时长</th>
+                            <td id="displayHours">— 小时</td>
+                        </tr>
+                        <tr>
+                            <th>主用武器</th>
+                            <td id="displayWeapon">—</td>
+                        </tr>
+                        <tr>
+                            <th>个人简介</th>
+                            <td id="displayBio">—</td>
+                        </tr>
+                        <tr>
+                            <th>偏好地图</th>
+                            <td id="displayMaps">—</td>
+                        </tr>
+                    </table>
+
+                    <div style="margin-top:30px;">
+                        <a href="form.html" class="btn btn-secondary">返回修改</a>
+                        <a href="../index.html" class="btn btn-primary" style="margin-left:10px;">返回首页</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>关于CS2</h4>
+                    <p>Counter-Strike 2 是Valve公司开发的战术射击游戏，是CS:GO的免费升级版，采用起源2引擎打造。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="../index.html">首页</a></li>
+                        <li><a href="intro.html">游戏介绍</a></li>
+                        <li><a href="weapons.html">武器系统</a></li>
+                        <li><a href="maps.html">游戏地图</a></li>
+                        <li><a href="multimedia.html">多媒体</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>更多内容</h4>
+                    <ul>
+                        <li><a href="teams.html">知名战队</a></li>
+                        <li><a href="gallery.html">精彩图库</a></li>
+                        <li><a href="tips.html">技巧攻略</a></li>
+                        <li><a href="animation.html">精彩动画</a></li>
+                        <li><a href="form.html">玩家登记</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>联系信息</h4>
+                    <p>江西师范大学人工智能学院</p>
+                    <p>《网页设计与制作》期末课程设计</p>
+                    <p>主题：Counter-Strike 2 游戏介绍</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2026 江西师范大学人工智能学院 | 学号：<strong>202526207032</strong> | 姓名：<strong>江维</strong></p>
+                <p>本站为课程设计作品，仅供参考学习使用</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+    <script src="../js/main.js"></script>
+</body>
+</html>
